@@ -1,0 +1,1001 @@
+brand,model,cc,segment,year,speedometer_type,top_speed_kmh,mileage_kmpl,fuel_tank_liters,factory_price_inr
+Honda,Hornet 2.0,184,mid,2020,Digital,137,43.8,10.1,100781
+Bajaj,Pulsar N250,249,mid,2024,Digital,157,33.2,14.9,123438
+Hero,Splendor Plus,97,budget,2020,Analog,95,64.2,8.7,60156
+Royal Enfield,Thunderbird 350X,346,premium,2025,Semi-Digital,152,29.1,17.3,146875
+Royal Enfield,Scram 411,411,premium,2023,Semi-Digital,165,23.4,14.9,166412
+Royal Enfield,Scram 411,411,premium,2021,Semi-Digital,201,24.3,16.7,154962
+TVS,Star City Plus,109,budget,2020,Semi-Digital,92,73.2,8.5,60938
+Hero,Super Splendor,125,budget,2023,Semi-Digital,115,60,13.5,73438
+Yamaha,FZ-S V3,149,mid,2021,Semi-Digital,118,51.9,14,96094
+Honda,CB350 H'ness,348,premium,2020,Digital,145,29.3,15.7,164062
+Yamaha,FZ-X,149,mid,2022,Digital,108,57.4,13.1,106250
+Royal Enfield,Hunter 350,349,premium,2024,Semi-Digital,148,34.9,19.4,121094
+TVS,Apache RR 310,312,premium,2024,Digital,157,34,15.3,230469
+Hero,Passion Pro,110,budget,2020,Semi-Digital,92,65.6,9.5,58594
+Hero,Xpulse 200 4V,199,mid,2024,Digital,137,41.8,11.7,130469
+Bajaj,Pulsar N250,249,mid,2024,Digital,161,30.6,16.2,137500
+TVS,Star City Plus,109,budget,2020,Semi-Digital,85,71.5,8.5,60938
+Hero,Super Splendor,125,budget,2021,Semi-Digital,109,54.8,13.1,74219
+KTM,Duke 250,248,premium,2025,Digital,163,31.3,13.7,174219
+KTM,Duke 200,199,mid,2022,Digital,134,38.9,11.9,161719
+Hero,Mavrick 440,440,premium,2021,Digital,194,22.8,14.2,170229
+Yamaha,R15 V4,155,mid,2023,Digital,132,40.8,11.1,139844
+Suzuki,V-Strom SX,249,premium,2022,Digital,158,35.6,13.4,176562
+Yamaha,MT-15 V2,155,mid,2025,Digital,125,37.8,13.4,132812
+KTM,Duke 200,199,mid,2024,Digital,122,37.4,12.1,146875
+TVS,Jupiter 110,109,budget,2020,Semi-Digital,94,63.8,8,59375
+Honda,SP 125,124,budget,2023,Digital,112,60,13.3,71094
+TVS,Apache RR 310,312,premium,2020,Digital,157,33.3,19.6,222656
+Honda,CB350 H'ness,348,premium,2021,Digital,159,30.3,17.8,157812
+TVS,Jupiter 110,109,budget,2022,Semi-Digital,98,63.2,9.5,62500
+TVS,Jupiter 110,109,budget,2022,Semi-Digital,87,61.8,9.2,59375
+Honda,CB350RS,348,premium,2020,Digital,146,35.1,15.5,170312
+Suzuki,V-Strom SX,249,premium,2021,Digital,147,35.3,19.2,182812
+Hero,Glamour,125,budget,2025,Semi-Digital,112,59,10.4,70312
+Hero,Super Splendor,125,budget,2021,Semi-Digital,112,53,11.6,74219
+TVS,Apache RTR 160,159,mid,2020,Semi-Digital,137,42.1,13.5,99219
+TVS,Jupiter 110,109,budget,2024,Semi-Digital,96,71.6,8.2,59375
+Bajaj,Pulsar 150,149,mid,2025,Semi-Digital,111,57.5,13.7,85938
+Royal Enfield,Meteor 350,349,premium,2022,Semi-Digital,153,30.5,16.9,167969
+Bajaj,Pulsar 150,149,mid,2020,Semi-Digital,114,56.5,11.2,89062
+Bajaj,Pulsar NS200,199,mid,2025,Digital,126,41.4,10.7,115625
+Honda,CD 110 Dream,109,budget,2021,Analog,92,75.3,8.3,58594
+Hero,Xtreme 125R,125,budget,2021,Digital,111,54.4,10.6,78906
+Hero,Splendor Plus,97,budget,2020,Analog,99,65.3,8.9,61719
+Yamaha,FZ-X,149,mid,2021,Digital,118,56.5,13,108594
+Yamaha,FZS 25,249,mid,2022,Digital,156,34,16.1,128125
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,127,38.4,10.9,100781
+KTM,Duke 390,373,premium,2020,Digital,184,23.8,19,232824
+Royal Enfield,Continental GT 650,648,premium,2024,Analog,186,23.9,18.6,258779
+Bajaj,Pulsar RS200,199,mid,2021,Digital,132,40.3,13.9,136719
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,133,37.8,10.2,104688
+Royal Enfield,Continental GT 650,648,premium,2023,Analog,186,20.8,13.1,252672
+Suzuki,Gixxer 250,249,mid,2021,Digital,160,34.2,14.4,134375
+Hero,Passion Pro,110,budget,2022,Semi-Digital,91,71.1,8.3,64062
+Honda,Hornet 2.0,184,mid,2023,Digital,129,37.2,11.6,114062
+Bajaj,Pulsar N160,160,mid,2020,Digital,129,44,13.2,94531
+Hero,Xtreme 125R,125,budget,2020,Digital,105,56.9,11.7,79688
+Royal Enfield,Scram 411,411,premium,2024,Semi-Digital,193,20.3,18.4,167939
+Yamaha,FZ-X,149,mid,2021,Digital,107,59.4,13,104688
+Royal Enfield,Continental GT 650,648,premium,2024,Analog,176,20.5,17.9,252672
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,135,44.2,11.9,94531
+Yamaha,R15 V4,155,mid,2023,Digital,129,43.9,12.2,139844
+Royal Enfield,Thunderbird 350X,346,premium,2025,Semi-Digital,149,31.6,14.3,142969
+Honda,CB200X,184,mid,2024,Digital,135,39.1,12.4,121875
+Honda,SP 125,124,budget,2020,Digital,109,48.6,12.2,80469
+Honda,CB300R,293,premium,2021,Digital,155,32.6,19.8,215625
+TVS,Radeon,109,budget,2024,Analog,86,69.9,9.9,65625
+Honda,CD 110 Dream,109,budget,2023,Analog,92,71.6,8.6,65625
+KTM,RC 200,199,mid,2025,Digital,126,46.5,10.3,162500
+TVS,Sport,99,budget,2022,Analog,100,73.2,9.4,50000
+Yamaha,FZ-S V3,149,mid,2021,Semi-Digital,111,56.2,12.6,94531
+TVS,Raider 125,124,budget,2025,Digital,114,56.3,11.2,78125
+KTM,Duke 200,199,mid,2020,Digital,133,43,10.4,167188
+Hero,Passion Pro,110,budget,2023,Semi-Digital,90,74.4,9.8,67188
+Bajaj,Pulsar 125,124,budget,2020,Semi-Digital,118,54.6,13.4,80469
+Royal Enfield,Bullet 350,346,premium,2022,Analog,157,34.4,14.8,135156
+Honda,Hornet 2.0,184,mid,2021,Digital,137,43.6,12.1,117969
+Yamaha,R15M,155,mid,2023,Digital,129,38.3,10.5,159375
+TVS,Sport,99,budget,2025,Analog,88,63.2,9.7,54688
+Yamaha,R15M,155,mid,2021,Digital,135,45.4,11.5,167188
+Yamaha,MT-03,321,premium,2020,Digital,165,30.8,15,373438
+TVS,Apache RR 310,312,premium,2024,Digital,155,31.6,15.6,230469
+Royal Enfield,Classic 350,349,premium,2025,Semi-Digital,164,30,16.3,161719
+Royal Enfield,Continental GT 650,648,premium,2024,Analog,162,22,15.3,254962
+Honda,SP 125,124,budget,2021,Digital,109,48.6,10.3,81250
+TVS,Jupiter 110,109,budget,2023,Semi-Digital,97,75.9,9.7,60938
+Hero,Super Splendor,125,budget,2025,Semi-Digital,107,61.6,12.8,71875
+Honda,SP 125,124,budget,2023,Digital,106,52.7,10.6,75781
+Suzuki,Gixxer,155,mid,2023,Semi-Digital,132,37.8,13.7,103906
+Honda,CB350RS,348,premium,2025,Digital,165,28.2,16.8,164844
+Hero,Mavrick 440,440,premium,2022,Digital,204,24.4,14.4,170229
+Royal Enfield,Interceptor 650,648,premium,2025,Analog,204,22.4,15.8,261832
+Hero,HF Deluxe,97,budget,2021,Analog,100,76.9,9.2,55469
+Royal Enfield,Himalayan 450,452,premium,2025,Digital,203,23.4,17.5,207634
+TVS,Ronin,225,mid,2021,Digital,149,28.9,14.4,135156
+Suzuki,Gixxer 250,249,mid,2022,Digital,148,34.5,18.2,153125
+Royal Enfield,Hunter 350,349,premium,2024,Semi-Digital,163,34.8,15.6,135156
+KTM,Duke 125,124,mid,2025,Digital,113,58.3,13.8,125781
+Honda,Unicorn,160,mid,2025,Semi-Digital,139,40.3,13.3,92188
+TVS,Apache RR 310,312,premium,2024,Digital,155,30.5,13.9,224219
+Yamaha,FZ-S V3,149,mid,2023,Semi-Digital,109,53.9,12.5,99219
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,123,45.6,11.4,86719
+KTM,Duke 125,124,mid,2020,Digital,111,49.6,10.2,132031
+Royal Enfield,Bullet 350,346,premium,2021,Analog,157,34.5,15.3,131250
+Honda,CB350RS,348,premium,2020,Digital,157,35.7,17.6,179688
+Hero,Glamour,125,budget,2025,Semi-Digital,110,52.7,11.7,69531
+Honda,Hornet 2.0,184,mid,2024,Digital,134,42.9,10.2,114062
+Suzuki,Access 125,124,budget,2025,Semi-Digital,118,59.6,13.6,67969
+Hero,Mavrick 440,440,premium,2022,Digital,200,20.8,15.7,182443
+Suzuki,Gixxer,155,mid,2024,Semi-Digital,140,38.1,12.9,102344
+Bajaj,Pulsar N250,249,mid,2022,Digital,163,31.2,17.7,127344
+Royal Enfield,Guerrilla 450,452,premium,2025,Digital,165,23.8,15.6,237405
+Honda,CB300R,293,premium,2023,Digital,153,33.3,19.1,212500
+Hero,Xtreme 160R,163,mid,2020,Digital,124,42.1,11.4,113281
+Suzuki,V-Strom SX,249,premium,2025,Digital,164,34.7,16.9,167969
+TVS,Raider 125,124,budget,2023,Digital,110,53,10.3,68750
+Hero,Glamour,125,budget,2024,Semi-Digital,116,52.9,12.4,69531
+Hero,Xtreme 160R,163,mid,2023,Digital,133,39.7,11.1,100000
+Yamaha,MT-03,321,premium,2021,Digital,156,32.7,15.8,337500
+Hero,Xpulse 200,199,mid,2023,Digital,129,44.7,13,104688
+Bajaj,Platina 110 H-Gear,115,budget,2025,Semi-Digital,116,59.4,10.2,58594
+Hero,Passion Pro,110,budget,2020,Semi-Digital,98,71.2,9.9,61719
+Bajaj,Platina 100,102,budget,2023,Analog,88,63.1,9,55469
+KTM,Duke 125,124,mid,2022,Digital,108,49.4,11.4,144531
+Honda,CB350RS,348,premium,2025,Digital,164,29.3,16.5,164844
+Yamaha,Saluto RX,113,budget,2023,Analog,115,52.7,11.8,60156
+TVS,Apache RR 310,312,premium,2022,Digital,154,30.5,13.5,228906
+Honda,Shine,124,budget,2024,Semi-Digital,106,61,12.6,71875
+Royal Enfield,Classic 350,349,premium,2021,Semi-Digital,150,29,13.3,154688
+KTM,Adventure 390,373,premium,2022,Digital,178,21.3,17.8,296183
+Hero,Xtreme 160R,163,mid,2025,Digital,132,42.6,13.9,110156
+Honda,CB500X,471,premium,2024,Digital,201,21,18,431298
+Honda,CD 110 Dream,109,budget,2024,Analog,87,72.9,8.7,59375
+Royal Enfield,Scram 411,411,premium,2020,Semi-Digital,168,20.4,16.6,158779
+Suzuki,Gixxer 250,249,mid,2021,Digital,159,34.9,14.1,152344
+Bajaj,Platina 100,102,budget,2025,Analog,99,65.6,9.6,54688
+Bajaj,Dominar 400,373,premium,2024,Digital,172,24.1,19.9,183969
+Yamaha,FZ-X,149,mid,2022,Digital,111,61.2,10.2,110156
+Yamaha,MT-15 V2,155,mid,2022,Digital,129,45.5,11.8,140625
+Yamaha,MT-03,321,premium,2023,Digital,151,34.4,16.5,339062
+TVS,Sport,99,budget,2022,Analog,95,77.2,9.8,52344
+Yamaha,FZS 25,249,mid,2021,Digital,142,32.9,16.8,132812
+Suzuki,Gixxer,155,mid,2023,Semi-Digital,133,37.4,10.3,103906
+Yamaha,R15M,155,mid,2022,Digital,129,44.2,11,158594
+KTM,Duke 390,373,premium,2024,Digital,193,19.7,16.9,224427
+Royal Enfield,Interceptor 650,648,premium,2022,Analog,161,20.7,14.7,262595
+Honda,Unicorn,160,mid,2025,Semi-Digital,130,40.5,11.9,93750
+Yamaha,MT-15 V2,155,mid,2020,Digital,126,37.3,11.3,135938
+TVS,Ronin,225,mid,2020,Digital,160,28.4,19.1,128906
+Royal Enfield,Bullet 350,346,premium,2023,Analog,152,33.9,17.8,132031
+Royal Enfield,Guerrilla 450,452,premium,2021,Digital,187,21.6,16.8,236641
+Royal Enfield,Classic 350,349,premium,2022,Semi-Digital,153,32.8,16.1,142969
+Royal Enfield,Himalayan 450,452,premium,2025,Digital,200,19.8,17.8,221374
+Hero,Glamour,125,budget,2023,Semi-Digital,112,50.1,13.8,70312
+Hero,Super Splendor,125,budget,2022,Semi-Digital,107,54.3,11.6,71875
+TVS,Apache RTR 160,159,mid,2022,Semi-Digital,137,42.2,12.8,89844
+Bajaj,Pulsar N250,249,mid,2025,Digital,144,29.7,16.1,139062
+Honda,Shine,124,budget,2022,Semi-Digital,107,53,13.4,73438
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,112,58.9,12.3,65625
+Yamaha,FZ-X,149,mid,2023,Digital,117,49.3,13.3,110938
+Hero,Mavrick 440,440,premium,2024,Digital,182,23,17.5,161832
+Bajaj,Pulsar 125,124,budget,2022,Semi-Digital,109,59.4,13.7,77344
+Bajaj,Pulsar RS200,199,mid,2025,Digital,140,39.5,11.2,133594
+Suzuki,Gixxer SF,155,mid,2024,Semi-Digital,139,38.5,10.2,106250
+Hero,Glamour,125,budget,2023,Semi-Digital,118,57,13.6,69531
+Suzuki,Gixxer 250,249,mid,2021,Digital,154,31.3,16.1,139844
+Yamaha,MT-15 V2,155,mid,2022,Digital,131,40.2,12.1,132031
+Honda,Unicorn,160,mid,2024,Semi-Digital,121,38.4,11.7,87500
+Bajaj,CT100,102,budget,2022,Analog,100,74.4,9,49219
+Honda,Shine,124,budget,2024,Semi-Digital,106,56.1,13.5,75000
+Yamaha,FZS 25,249,mid,2022,Digital,163,34.9,13.3,124219
+Hero,Xtreme 160R,163,mid,2024,Digital,134,40.9,12.7,107031
+Honda,CB200X,184,mid,2024,Digital,131,42.6,11.6,110156
+Hero,Xtreme 125R,125,budget,2021,Digital,109,55.3,11.3,75781
+Royal Enfield,Meteor 350,349,premium,2025,Semi-Digital,156,32.7,16.9,155469
+Yamaha,FZS 25,249,mid,2023,Digital,165,32.6,14.9,135156
+Bajaj,Dominar 400,373,premium,2025,Digital,209,23.2,14.7,190076
+Honda,Hornet 2.0,184,mid,2023,Digital,133,43.9,13.5,103906
+Hero,Xpulse 200,199,mid,2023,Digital,132,41.8,13.6,117188
+Royal Enfield,Hunter 350,349,premium,2021,Semi-Digital,162,33.1,19.7,129688
+TVS,Apache RTR 160,159,mid,2022,Semi-Digital,126,44.7,12.2,94531
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,124,45.2,10.3,90625
+KTM,Adventure 390,373,premium,2024,Digital,195,20.8,18.2,281679
+TVS,Sport,99,budget,2023,Analog,88,65.5,8.2,50781
+Honda,CB350 H'ness,348,premium,2022,Digital,155,33.2,15.2,150781
+Hero,Xpulse 200,199,mid,2021,Digital,121,44.4,13.7,120312
+Hero,Super Splendor,125,budget,2020,Semi-Digital,105,60,13.7,75781
+Royal Enfield,Bullet 350,346,premium,2021,Analog,144,35,18.7,132031
+Royal Enfield,Bullet 350,346,premium,2021,Analog,150,28.3,14.2,129688
+KTM,Duke 200,199,mid,2021,Digital,124,37.9,10,164062
+Royal Enfield,Interceptor 650,648,premium,2022,Analog,196,22.4,17.8,237405
+Hero,Xpulse 200,199,mid,2022,Digital,129,42,11.5,116406
+Bajaj,Pulsar RS200,199,mid,2025,Digital,137,40.7,13.3,130469
+TVS,Star City Plus,109,budget,2020,Semi-Digital,96,69.1,8.1,65625
+Suzuki,Gixxer SF 250,249,mid,2021,Digital,156,30.7,18,162500
+Yamaha,R15 V4,155,mid,2024,Digital,133,38.3,11.8,131250
+TVS,Ronin,225,mid,2020,Digital,141,32.6,16.8,133594
+Hero,Xpulse 200,199,mid,2025,Digital,125,39.9,12.6,121094
+KTM,Duke 390,373,premium,2021,Digital,203,21.3,17.6,232061
+Royal Enfield,Thunderbird 350X,346,premium,2022,Semi-Digital,147,33.7,16.2,135938
+Suzuki,Gixxer 250,249,mid,2025,Digital,148,30.8,18.4,142969
+Hero,Super Splendor,125,budget,2023,Semi-Digital,107,51.6,12.4,73438
+Hero,Xtreme 160R,163,mid,2022,Digital,121,39.2,10.9,100781
+Royal Enfield,Meteor 350,349,premium,2023,Semi-Digital,144,30.5,15.1,166406
+Hero,Xpulse 200,199,mid,2022,Digital,133,43.3,13.8,114062
+Royal Enfield,Continental GT 650,648,premium,2021,Analog,171,20.9,15.1,271756
+Honda,CB350RS,348,premium,2021,Digital,144,32.4,15.3,180469
+Honda,CD 110 Dream,109,budget,2024,Analog,86,75.5,9.2,64844
+Hero,Mavrick 440,440,premium,2020,Digital,173,20.5,14.5,163359
+Bajaj,Pulsar 150,149,mid,2024,Semi-Digital,111,60.5,11.3,96875
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,135,40.6,11.9,103125
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,163,34.8,19.5,175000
+KTM,Duke 390,373,premium,2025,Digital,191,23.8,15.4,229008
+Yamaha,R15 V4,155,mid,2024,Digital,131,44.3,12,150781
+Suzuki,Gixxer 250,249,mid,2023,Digital,161,35.4,14,156250
+Bajaj,Dominar 400,373,premium,2024,Digital,199,21.3,19.4,170229
+Yamaha,R15 V4,155,mid,2020,Digital,128,42.3,12,129688
+KTM,RC 390,373,premium,2022,Digital,175,22.1,18.7,267939
+TVS,Raider 125,124,budget,2020,Digital,112,55.9,12.6,77344
+Hero,Super Splendor,125,budget,2023,Semi-Digital,110,56.8,12.6,65625
+Royal Enfield,Bullet 350,346,premium,2025,Analog,147,35.2,19.2,138281
+Yamaha,FZS 25,249,mid,2022,Digital,158,35.1,13.1,124219
+Bajaj,Pulsar NS200,199,mid,2024,Digital,129,46.3,13.3,118750
+Royal Enfield,Interceptor 650,648,premium,2022,Analog,204,23.5,13.4,254962
+KTM,RC 390,373,premium,2022,Digital,185,24.4,18.5,245038
+Yamaha,Saluto RX,113,budget,2022,Analog,117,50.9,13.2,58594
+Hero,Mavrick 440,440,premium,2020,Digital,184,20.2,13,160305
+TVS,Ronin,225,mid,2023,Digital,154,29.6,13.7,128125
+Honda,Shine,124,budget,2020,Semi-Digital,105,59.8,12.9,68750
+Suzuki,V-Strom SX,249,premium,2022,Digital,145,33.4,16.5,182812
+Hero,Xpulse 200 4V,199,mid,2024,Digital,127,40.6,10.8,114844
+Honda,Unicorn,160,mid,2025,Semi-Digital,130,40.8,13.9,84375
+Honda,CB350 H'ness,348,premium,2025,Digital,152,30.6,17.4,158594
+TVS,Star City Plus,109,budget,2021,Semi-Digital,91,63.5,9.4,62500
+Suzuki,Gixxer SF 250,249,mid,2023,Digital,149,31.5,17.7,140625
+Honda,CB350 H'ness,348,premium,2024,Digital,152,31.4,16.4,167188
+KTM,Duke 200,199,mid,2020,Digital,131,42.4,10.4,157031
+TVS,Star City Plus,109,budget,2023,Semi-Digital,97,71.1,8.2,65625
+Honda,SP 125,124,budget,2023,Digital,112,57.5,13.1,73438
+Yamaha,R3,321,premium,2025,Digital,142,31.4,14,332031
+TVS,Ronin,225,mid,2022,Digital,154,31.8,13.3,125781
+Honda,Hornet 2.0,184,mid,2021,Digital,127,46.3,11.3,100781
+KTM,RC 200,199,mid,2024,Digital,133,38.8,13.5,180469
+Yamaha,Saluto RX,113,budget,2024,Analog,107,52.1,10.7,59375
+Royal Enfield,Classic 350,349,premium,2024,Semi-Digital,160,32.2,15.7,145312
+Honda,Hornet 2.0,184,mid,2025,Digital,129,44.1,10.5,107031
+Honda,CB200X,184,mid,2023,Digital,133,42.1,11.7,112500
+Yamaha,R15 V4,155,mid,2022,Digital,135,42.6,13.4,143750
+Hero,Xtreme 160R,163,mid,2023,Digital,137,45.2,12.7,111719
+KTM,Duke 390,373,premium,2022,Digital,208,19.5,14.6,244275
+TVS,Apache RTR 160 4V,159,mid,2024,Digital,123,42.5,13.3,100000
+Royal Enfield,Scram 411,411,premium,2025,Semi-Digital,187,22.2,18.3,164885
+TVS,Apache RR 310,312,premium,2025,Digital,143,31.5,17.1,232031
+Royal Enfield,Thunderbird 350X,346,premium,2024,Semi-Digital,146,29.2,15.5,153125
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,128,39.9,13.3,95312
+Honda,CB350 H'ness,348,premium,2025,Digital,144,34.8,15.3,176562
+TVS,Star City Plus,109,budget,2025,Semi-Digital,98,72.2,9.6,66406
+Honda,Shine,124,budget,2025,Semi-Digital,120,54.4,10.4,69531
+Yamaha,FZ-S V3,149,mid,2022,Semi-Digital,118,53.6,13.3,103906
+Royal Enfield,Hunter 350,349,premium,2025,Semi-Digital,164,35,18.5,129688
+Yamaha,FZ-S V3,149,mid,2021,Semi-Digital,118,48.4,13.5,93750
+TVS,Apache RR 310,312,premium,2025,Digital,142,30.9,14.2,207031
+KTM,Duke 125,124,mid,2020,Digital,108,57.1,10.5,139844
+Bajaj,Pulsar RS200,199,mid,2021,Digital,133,45.2,11.5,137500
+Honda,Unicorn,160,mid,2021,Semi-Digital,124,44.8,10.3,84375
+Hero,HF Deluxe,97,budget,2023,Analog,89,72.2,9.7,55469
+Honda,Shine,124,budget,2021,Semi-Digital,118,53.5,11.1,75000
+Honda,CD 110 Dream,109,budget,2021,Analog,85,74.7,9,58594
+Yamaha,MT-03,321,premium,2024,Digital,143,32,13.5,341406
+Hero,HF Deluxe,97,budget,2020,Analog,90,68.7,8,58594
+Hero,Xpulse 200 4V,199,mid,2023,Digital,140,42.1,12.8,111719
+Honda,CD 110 Dream,109,budget,2023,Analog,91,66.8,9.2,62500
+Hero,Xpulse 200 4V,199,mid,2024,Digital,122,37.5,12.4,117188
+TVS,Ronin,225,mid,2022,Digital,162,33.6,16.7,132031
+TVS,Jupiter 110,109,budget,2023,Semi-Digital,88,73.9,8.5,59375
+Hero,Xpulse 200 4V,199,mid,2024,Digital,131,41.5,10.7,116406
+Bajaj,CT100,102,budget,2020,Analog,85,63.5,8.5,45312
+Yamaha,FZS 25,249,mid,2022,Digital,162,32.4,14.7,125781
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,141,33.3,19.9,157812
+KTM,Duke 200,199,mid,2021,Digital,137,40.3,11.2,145312
+TVS,Apache RR 310,312,premium,2024,Digital,164,35.8,18.3,227344
+TVS,Star City Plus,109,budget,2025,Semi-Digital,85,67.4,8.8,60156
+TVS,Ronin,225,mid,2021,Digital,144,35.5,19.3,121094
+Suzuki,Access 125,124,budget,2020,Semi-Digital,109,56.1,12.4,69531
+Hero,Xpulse 200,199,mid,2022,Digital,132,45.5,10.9,111719
+Bajaj,Pulsar N160,160,mid,2024,Digital,134,38.6,11.4,95312
+Bajaj,Pulsar NS200,199,mid,2022,Digital,129,38.5,10.6,116406
+TVS,Star City Plus,109,budget,2023,Semi-Digital,90,66,9.1,68750
+Suzuki,Gixxer SF 250,249,mid,2023,Digital,141,29.1,15.6,146094
+Honda,CD 110 Dream,109,budget,2021,Analog,91,78.4,8.2,61719
+Royal Enfield,Bullet 350,346,premium,2023,Analog,163,31.5,17.8,128125
+Bajaj,Platina 110 H-Gear,115,budget,2021,Semi-Digital,106,60.1,12.6,60938
+Yamaha,R15M,155,mid,2024,Digital,133,40.8,11,153906
+Suzuki,Gixxer 250,249,mid,2024,Digital,165,31.8,16.5,151562
+Royal Enfield,Interceptor 650,648,premium,2023,Analog,209,24.1,16.7,238931
+Bajaj,Dominar 400,373,premium,2021,Digital,210,22.2,17,196947
+Royal Enfield,Interceptor 650,648,premium,2020,Analog,180,20.6,17.9,241985
+Royal Enfield,Himalayan 450,452,premium,2023,Digital,191,23.8,13.3,232824
+Hero,Xpulse 200,199,mid,2022,Digital,139,40.3,12.9,108594
+Royal Enfield,Classic 350,349,premium,2022,Semi-Digital,156,34.1,17.9,141406
+KTM,Duke 125,124,mid,2025,Digital,118,58.1,11.3,138281
+Suzuki,V-Strom SX,249,premium,2025,Digital,145,33.3,15.1,177344
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,106,59.6,10.9,64844
+Honda,Unicorn,160,mid,2020,Semi-Digital,130,40.5,13.3,96094
+Royal Enfield,Bullet 350,346,premium,2020,Analog,165,30.9,15.7,135938
+KTM,Duke 390,373,premium,2024,Digital,184,21.2,17.6,254198
+Bajaj,Pulsar RS200,199,mid,2021,Digital,128,37.2,13.6,129688
+Bajaj,CT100,102,budget,2025,Analog,100,67.3,8.3,48438
+KTM,RC 390,373,premium,2022,Digital,195,21.5,15.1,241985
+Honda,SP 125,124,budget,2025,Digital,105,49.1,12.5,71094
+Yamaha,MT-15 V2,155,mid,2023,Digital,135,46.8,11.9,126562
+TVS,Jupiter 110,109,budget,2023,Semi-Digital,99,67.8,8.5,58594
+TVS,Raider 125,124,budget,2024,Digital,116,49.5,10.9,75000
+Hero,Xpulse 200,199,mid,2023,Digital,135,43.9,11.2,119531
+KTM,Duke 125,124,mid,2023,Digital,109,59,10.7,145312
+Bajaj,Platina 100,102,budget,2025,Analog,98,62.9,8.3,57031
+TVS,Jupiter 110,109,budget,2022,Semi-Digital,97,68.1,9,60938
+Hero,HF Deluxe,97,budget,2024,Analog,89,63.5,9.5,57031
+Honda,SP 125,124,budget,2025,Digital,116,59.9,11.9,82031
+Yamaha,FZS 25,249,mid,2022,Digital,152,33.4,17.8,119531
+Hero,Xtreme 160R,163,mid,2023,Digital,129,40.4,13.4,109375
+Honda,SP 125,124,budget,2024,Digital,115,58.6,12.6,82031
+Bajaj,Pulsar 150,149,mid,2021,Semi-Digital,116,58.4,10.3,89062
+Yamaha,R3,321,premium,2021,Digital,146,28.4,13.2,346094
+Hero,Xtreme 160R,163,mid,2021,Digital,140,42.1,11.5,112500
+Yamaha,Saluto RX,113,budget,2023,Analog,113,52.9,10.2,55469
+Bajaj,Pulsar N250,249,mid,2025,Digital,156,33.2,13.1,135938
+Honda,CB300R,293,premium,2023,Digital,149,32.8,19,215625
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,108,53.6,13.9,97656
+Royal Enfield,Guerrilla 450,452,premium,2025,Digital,164,19.9,15.3,223664
+TVS,Apache RTR 160,159,mid,2024,Semi-Digital,136,38.9,11.6,89844
+Royal Enfield,Meteor 350,349,premium,2020,Semi-Digital,153,30.2,17.1,168750
+Bajaj,Pulsar 150,149,mid,2021,Semi-Digital,116,58.8,13.4,87500
+Suzuki,V-Strom SX,249,premium,2022,Digital,157,33.7,17.6,163281
+Bajaj,Pulsar RS200,199,mid,2020,Digital,138,40.7,11.9,133594
+Hero,Mavrick 440,440,premium,2021,Digital,179,21.4,14,170992
+Bajaj,Pulsar N160,160,mid,2025,Digital,125,38.4,13.9,99219
+Royal Enfield,Meteor 350,349,premium,2020,Semi-Digital,145,32.6,13.9,167969
+KTM,RC 390,373,premium,2020,Digital,194,19.4,19.2,261069
+Suzuki,Gixxer,155,mid,2023,Semi-Digital,131,39.2,12,100000
+TVS,Ronin,225,mid,2023,Digital,156,31.7,19.2,121875
+Honda,CB350 H'ness,348,premium,2021,Digital,165,29.4,18.1,160156
+Honda,CB300R,293,premium,2025,Digital,160,31,14.8,201562
+Suzuki,Gixxer SF,155,mid,2023,Semi-Digital,120,43.5,11.8,115625
+Honda,CB200X,184,mid,2020,Digital,120,43.9,12.6,117969
+TVS,Raider 125,124,budget,2020,Digital,108,55.2,12,75781
+Bajaj,Pulsar N160,160,mid,2023,Digital,129,44.1,13.6,106250
+Yamaha,MT-15 V2,155,mid,2024,Digital,135,45.4,10.3,128906
+Honda,SP 125,124,budget,2020,Digital,106,51.9,13.4,81250
+Royal Enfield,Scram 411,411,premium,2025,Semi-Digital,162,23.9,17.5,171756
+Royal Enfield,Bullet 350,346,premium,2023,Analog,150,31,19.7,133594
+TVS,Raider 125,124,budget,2025,Digital,110,57,10.2,78125
+Bajaj,CT100,102,budget,2022,Analog,90,73,9.2,43750
+Honda,CB300R,293,premium,2025,Digital,148,28.5,19.1,210156
+Suzuki,Gixxer,155,mid,2024,Semi-Digital,136,45.8,10.4,110156
+TVS,Star City Plus,109,budget,2021,Semi-Digital,86,75.7,9,64062
+Yamaha,FZS 25,249,mid,2021,Digital,150,30.6,16.9,135938
+Royal Enfield,Continental GT 650,648,premium,2023,Analog,191,21.7,18.2,255725
+Hero,Passion Pro,110,budget,2025,Semi-Digital,94,75.5,9.3,58594
+Royal Enfield,Hunter 350,349,premium,2025,Semi-Digital,164,30.7,17.6,125781
+Yamaha,Saluto RX,113,budget,2025,Analog,114,53.1,10.4,54688
+Bajaj,Platina 100,102,budget,2023,Analog,91,63.4,8.4,53125
+Bajaj,Pulsar 150,149,mid,2024,Semi-Digital,108,59.5,13.8,92969
+Honda,CB350 H'ness,348,premium,2021,Digital,158,35.3,17.8,176562
+Bajaj,Platina 110 H-Gear,115,budget,2023,Semi-Digital,115,56.4,13.9,64844
+TVS,Star City Plus,109,budget,2025,Semi-Digital,89,75.1,9,61719
+Suzuki,Gixxer SF 250,249,mid,2025,Digital,146,29.8,15.4,160938
+Honda,CB300R,293,premium,2022,Digital,160,32.3,16.9,227344
+KTM,Duke 390,373,premium,2021,Digital,193,23.6,13.4,243511
+Hero,Xpulse 200,199,mid,2022,Digital,124,43.8,10.8,107812
+Suzuki,Gixxer 250,249,mid,2021,Digital,147,33.8,16.6,133594
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,130,46.6,11,108594
+KTM,Adventure 390,373,premium,2021,Digital,197,21.3,18.4,289313
+Bajaj,Pulsar 150,149,mid,2022,Semi-Digital,108,61.1,12.2,86719
+Honda,CB300R,293,premium,2022,Digital,144,33.6,17.2,199219
+TVS,Apache RR 310,312,premium,2024,Digital,147,30.6,14.1,218750
+Suzuki,Gixxer 250,249,mid,2024,Digital,150,33.3,16.7,145312
+Suzuki,V-Strom SX,249,premium,2024,Digital,147,30.8,14.7,180469
+Hero,Xtreme 125R,125,budget,2022,Digital,114,53.5,12.1,84375
+Yamaha,MT-03,321,premium,2024,Digital,142,30.6,16.7,356250
+Hero,Xpulse 200 4V,199,mid,2025,Digital,123,41.2,13.5,115625
+KTM,RC 390,373,premium,2020,Digital,205,19.5,13.4,261832
+TVS,Radeon,109,budget,2022,Analog,99,68.4,8,61719
+Honda,CB200X,184,mid,2020,Digital,122,37.4,11.2,117969
+TVS,Apache RR 310,312,premium,2024,Digital,161,31.2,14.5,222656
+KTM,Duke 125,124,mid,2024,Digital,116,50.3,10.6,142969
+Hero,Xtreme 125R,125,budget,2025,Digital,116,52.4,13.4,75781
+Honda,CB350RS,348,premium,2024,Digital,161,29,16.2,162500
+Suzuki,Gixxer SF 250,249,mid,2025,Digital,155,33.7,17.6,142188
+Honda,SP 125,124,budget,2024,Digital,114,54.3,11.5,74219
+Royal Enfield,Meteor 350,349,premium,2022,Semi-Digital,160,33.6,13.9,175781
+Royal Enfield,Bullet 350,346,premium,2020,Analog,143,31.9,18.9,145312
+Honda,CB350 H'ness,348,premium,2025,Digital,142,28.7,13.2,174219
+KTM,Duke 200,199,mid,2021,Digital,137,42.4,11.5,163281
+Bajaj,Pulsar RS200,199,mid,2024,Digital,136,41.6,10,145312
+TVS,Sport,99,budget,2024,Analog,89,74.3,9.9,56250
+Honda,CB350RS,348,premium,2021,Digital,147,34,13.3,178125
+Bajaj,Pulsar NS200,199,mid,2025,Digital,121,45.8,13.9,117188
+TVS,Apache RTR 160,159,mid,2020,Semi-Digital,132,40.8,12.1,98438
+Royal Enfield,Continental GT 650,648,premium,2021,Analog,190,21.9,16.1,279389
+Bajaj,Dominar 400,373,premium,2023,Digital,198,20.2,18.7,170992
+Honda,Hornet 2.0,184,mid,2021,Digital,133,43.5,12.3,109375
+Bajaj,CT100,102,budget,2023,Analog,93,62.5,9.2,43750
+Hero,Passion Pro,110,budget,2023,Semi-Digital,100,65.2,9.2,66406
+Bajaj,Pulsar 125,124,budget,2021,Semi-Digital,119,52.9,11.5,75781
+Honda,CB300R,293,premium,2023,Digital,144,33.4,19.3,197656
+Hero,Super Splendor,125,budget,2020,Semi-Digital,109,54.8,13.6,74219
+KTM,RC 390,373,premium,2025,Digital,190,21.6,19.4,256489
+Honda,SP 125,124,budget,2025,Digital,118,52.1,13,75781
+Hero,Splendor Plus,97,budget,2021,Analog,95,65.1,8.9,58594
+TVS,Radeon,109,budget,2024,Analog,97,66.2,9,58594
+Royal Enfield,Guerrilla 450,452,premium,2025,Digital,205,21.2,13.8,223664
+Bajaj,Dominar 400,373,premium,2024,Digital,210,22,17.9,181679
+Hero,Xtreme 160R,163,mid,2020,Digital,135,45.3,11.1,100000
+Royal Enfield,Guerrilla 450,452,premium,2024,Digital,193,22.6,13.4,206870
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,114,60.7,12,64062
+Bajaj,Dominar 400,373,premium,2023,Digital,170,19.4,15.5,186260
+KTM,Duke 125,124,mid,2024,Digital,107,49.3,13.7,134375
+Royal Enfield,Thunderbird 350X,346,premium,2021,Semi-Digital,152,31.7,15.8,140625
+Honda,Unicorn,160,mid,2024,Semi-Digital,128,45.1,11,90625
+KTM,Adventure 390,373,premium,2024,Digital,189,24.4,19,295420
+Yamaha,MT-15 V2,155,mid,2022,Digital,127,43.8,12.1,125000
+Hero,HF Deluxe,97,budget,2021,Analog,95,72.9,9,56250
+Royal Enfield,Himalayan 450,452,premium,2021,Digital,172,24.3,18.1,207634
+TVS,Jupiter 110,109,budget,2025,Semi-Digital,88,67.6,9.9,59375
+Yamaha,R15M,155,mid,2024,Digital,131,45.5,13.5,159375
+Yamaha,R15 V4,155,mid,2023,Digital,138,39.2,11.9,133594
+Suzuki,Gixxer 250,249,mid,2025,Digital,143,31.7,13.1,133594
+Bajaj,Pulsar NS200,199,mid,2024,Digital,128,38.8,11.4,114844
+Bajaj,Pulsar 125,124,budget,2024,Semi-Digital,117,53.2,10.5,74219
+Bajaj,Dominar 400,373,premium,2025,Digital,184,21.6,14,192366
+Hero,HF Deluxe,97,budget,2024,Analog,95,70.3,9.7,51562
+Hero,Xtreme 160R,163,mid,2022,Digital,140,41.8,11,103906
+Royal Enfield,Scram 411,411,premium,2021,Semi-Digital,182,21.5,17,165649
+Suzuki,Gixxer SF,155,mid,2022,Semi-Digital,134,42.1,11.9,107031
+Honda,CB350RS,348,premium,2020,Digital,158,33,13.6,182031
+Royal Enfield,Hunter 350,349,premium,2022,Semi-Digital,152,32.8,18.2,123438
+Suzuki,Access 125,124,budget,2025,Semi-Digital,112,50.1,12.8,75781
+Honda,CD 110 Dream,109,budget,2020,Analog,85,70.8,8.2,57812
+Honda,CB500X,471,premium,2021,Digital,178,20.7,16.7,412977
+Bajaj,Platina 100,102,budget,2024,Analog,99,76.1,8.9,49219
+Suzuki,Gixxer 250,249,mid,2024,Digital,153,34.9,15.2,136719
+Royal Enfield,Thunderbird 350X,346,premium,2020,Semi-Digital,148,31,16.7,143750
+Honda,CB350 H'ness,348,premium,2023,Digital,155,35.4,18.6,160156
+Bajaj,Dominar 400,373,premium,2025,Digital,175,21.7,15.7,191603
+Royal Enfield,Continental GT 650,648,premium,2025,Analog,199,23.4,18.2,248092
+TVS,Raider 125,124,budget,2025,Digital,119,49.9,12.5,73438
+Bajaj,Pulsar 150,149,mid,2025,Semi-Digital,108,50.9,11.8,87500
+Hero,HF Deluxe,97,budget,2020,Analog,100,68.7,8.7,52344
+Honda,CB350RS,348,premium,2020,Digital,148,29.6,19.8,159375
+TVS,Star City Plus,109,budget,2021,Semi-Digital,88,64.9,8.9,62500
+TVS,Ronin,225,mid,2021,Digital,148,32.2,15.5,138281
+Hero,Xtreme 160R,163,mid,2024,Digital,120,41.3,10.5,111719
+TVS,Star City Plus,109,budget,2021,Semi-Digital,89,73.2,8.3,59375
+Honda,Shine,124,budget,2024,Semi-Digital,116,49.2,13.2,72656
+Honda,CB300R,293,premium,2020,Digital,165,34,17.8,210156
+Royal Enfield,Himalayan 450,452,premium,2021,Digital,178,21.7,17,225191
+Suzuki,Gixxer 250,249,mid,2021,Digital,157,35.2,16.1,140625
+TVS,Jupiter 110,109,budget,2022,Semi-Digital,90,68,9.6,63281
+TVS,Sport,99,budget,2022,Analog,100,64.8,8.6,51562
+Royal Enfield,Classic 350,349,premium,2021,Semi-Digital,141,29.5,13.7,142969
+Royal Enfield,Interceptor 650,648,premium,2020,Analog,174,19.6,19.5,254198
+Bajaj,Pulsar NS200,199,mid,2023,Digital,121,45,13.3,120312
+Hero,Xpulse 200,199,mid,2020,Digital,122,45.4,10.4,119531
+Bajaj,Dominar 400,373,premium,2023,Digital,171,22.4,18.2,183969
+Royal Enfield,Himalayan 450,452,premium,2022,Digital,171,20.2,17.6,223664
+Suzuki,Gixxer SF,155,mid,2025,Semi-Digital,130,42.5,11.7,122656
+Royal Enfield,Classic 350,349,premium,2023,Semi-Digital,148,35.3,19.7,154688
+Hero,Splendor Plus,97,budget,2021,Analog,94,63.9,8.4,60156
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,156,35.2,14.1,151562
+Hero,Super Splendor,125,budget,2023,Semi-Digital,113,51.7,12.3,69531
+Bajaj,Pulsar N250,249,mid,2020,Digital,162,31.9,17.2,133594
+TVS,Apache RR 310,312,premium,2023,Digital,150,35.2,15.9,202344
+Honda,CB200X,184,mid,2022,Digital,140,46.3,12.1,124219
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,161,29.3,17,164844
+Honda,Shine,124,budget,2024,Semi-Digital,120,52.8,11.6,67188
+Honda,CD 110 Dream,109,budget,2024,Analog,91,69.7,8.4,60156
+Suzuki,Gixxer,155,mid,2023,Semi-Digital,138,43.9,11.7,101562
+Royal Enfield,Thunderbird 350X,346,premium,2023,Semi-Digital,151,29.5,17.4,137500
+KTM,Adventure 390,373,premium,2020,Digital,206,20.2,14.7,254962
+Honda,CB350RS,348,premium,2022,Digital,149,34.3,14.5,182031
+Suzuki,Gixxer SF,155,mid,2024,Semi-Digital,124,41.8,13.6,107812
+Suzuki,Gixxer,155,mid,2020,Semi-Digital,121,43.2,10.3,97656
+TVS,Raider 125,124,budget,2024,Digital,117,48.7,13.9,75781
+Honda,SP 125,124,budget,2020,Digital,119,50.9,10.2,81250
+Suzuki,Gixxer,155,mid,2021,Semi-Digital,131,40.5,14,102344
+Yamaha,R3,321,premium,2021,Digital,140,35,14.1,339062
+KTM,Duke 125,124,mid,2021,Digital,112,56.5,11.7,139844
+TVS,Ronin,225,mid,2021,Digital,158,33.2,19,137500
+TVS,Ronin,225,mid,2024,Digital,164,35.8,19.4,132812
+Royal Enfield,Meteor 350,349,premium,2023,Semi-Digital,144,30.6,19.7,152344
+TVS,Apache RR 310,312,premium,2020,Digital,146,29.3,18.3,216406
+TVS,Raider 125,124,budget,2023,Digital,116,57.5,10.5,75781
+Yamaha,FZS 25,249,mid,2023,Digital,145,31.8,18.4,133594
+Hero,HF Deluxe,97,budget,2023,Analog,91,78.2,9.7,58594
+Yamaha,R15 V4,155,mid,2023,Digital,121,41,12.9,144531
+KTM,Duke 125,124,mid,2023,Digital,106,56.9,13.3,139062
+Hero,Xtreme 125R,125,budget,2023,Digital,106,55.8,13.5,86719
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,124,43.9,10.4,104688
+Yamaha,R3,321,premium,2020,Digital,152,32.4,14.3,329688
+Bajaj,Pulsar N160,160,mid,2025,Digital,125,46.1,11.8,107812
+Royal Enfield,Scram 411,411,premium,2020,Semi-Digital,170,22.6,18.4,153435
+Royal Enfield,Bullet 350,346,premium,2022,Analog,162,29.5,18.1,138281
+Yamaha,Saluto RX,113,budget,2023,Analog,113,48.4,12.2,56250
+Hero,Splendor Plus,97,budget,2024,Analog,98,69.6,8,58594
+Suzuki,Gixxer SF 250,249,mid,2020,Digital,144,28.5,14,146875
+Hero,Super Splendor,125,budget,2022,Semi-Digital,118,49,12.4,71875
+Suzuki,V-Strom SX,249,premium,2023,Digital,149,28.9,18.7,163281
+KTM,RC 200,199,mid,2024,Digital,128,44,10.8,177344
+Bajaj,Pulsar NS200,199,mid,2024,Digital,122,42.3,13.7,119531
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,131,47,12.1,103906
+Yamaha,R15M,155,mid,2023,Digital,126,39.9,12.5,156250
+Honda,CB200X,184,mid,2025,Digital,130,41.1,10.8,121875
+Bajaj,Pulsar N160,160,mid,2022,Digital,130,42.1,11.4,104688
+Hero,Glamour,125,budget,2023,Semi-Digital,120,54.7,10.6,78125
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,106,60.6,12.7,107812
+Suzuki,V-Strom SX,249,premium,2022,Digital,144,28.7,19.9,172656
+Suzuki,Gixxer SF,155,mid,2022,Semi-Digital,129,38.1,11.7,119531
+Yamaha,R15M,155,mid,2020,Digital,129,39.1,13.1,165625
+Honda,Shine,124,budget,2024,Semi-Digital,115,50.4,11.2,69531
+Royal Enfield,Classic 350,349,premium,2023,Semi-Digital,144,33.4,15.7,143750
+Suzuki,Access 125,124,budget,2020,Semi-Digital,115,59.9,12.1,65625
+TVS,Ronin,225,mid,2022,Digital,146,30.6,18.4,118750
+Honda,CB200X,184,mid,2024,Digital,123,42.6,11.3,113281
+Honda,CB350RS,348,premium,2020,Digital,159,28.7,13.9,184375
+Yamaha,FZS 25,249,mid,2025,Digital,145,31.4,18.9,137500
+Yamaha,Saluto RX,113,budget,2020,Analog,107,58.4,13.3,59375
+Yamaha,FZ-X,149,mid,2024,Digital,112,54.6,11,98438
+Royal Enfield,Scram 411,411,premium,2022,Semi-Digital,161,21.8,16.4,161069
+Bajaj,Platina 100,102,budget,2020,Analog,88,63.3,9.6,51562
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,135,42.5,13.3,112500
+KTM,RC 390,373,premium,2025,Digital,171,23,19.5,267176
+Yamaha,R15 V4,155,mid,2020,Digital,125,45.2,12.4,132031
+Royal Enfield,Continental GT 650,648,premium,2021,Analog,197,23.7,17.6,252672
+Yamaha,Saluto RX,113,budget,2025,Analog,115,51.1,11.2,58594
+KTM,RC 390,373,premium,2022,Digital,192,19.4,13.4,264885
+Suzuki,Gixxer SF 250,249,mid,2025,Digital,149,29,17.1,164062
+Royal Enfield,Meteor 350,349,premium,2023,Semi-Digital,155,33.2,18.9,169531
+Royal Enfield,Scram 411,411,premium,2021,Semi-Digital,160,20,18,173282
+Yamaha,R15 V4,155,mid,2025,Digital,133,43.4,12.4,144531
+KTM,RC 200,199,mid,2020,Digital,127,40.8,12.3,171094
+TVS,Sport,99,budget,2022,Analog,86,67.8,8.2,54688
+Yamaha,MT-15 V2,155,mid,2024,Digital,128,46.9,13.6,142969
+Honda,Shine,124,budget,2022,Semi-Digital,114,49.4,12.1,67188
+Hero,HF Deluxe,97,budget,2025,Analog,94,68.7,9.8,54688
+TVS,Apache RR 310,312,premium,2022,Digital,158,32.6,18.7,226562
+Hero,Glamour,125,budget,2020,Semi-Digital,113,51.7,13,71875
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,113,59.1,13.4,66406
+Royal Enfield,Hunter 350,349,premium,2021,Semi-Digital,164,34.6,17.6,139062
+Bajaj,Platina 100,102,budget,2023,Analog,88,66,9,50781
+Yamaha,FZS 25,249,mid,2024,Digital,152,33.4,19.1,133594
+Hero,HF Deluxe,97,budget,2025,Analog,86,77.8,8.7,53125
+KTM,RC 390,373,premium,2023,Digital,166,20.8,16.2,260305
+TVS,Sport,99,budget,2025,Analog,90,73,8,55469
+Hero,Xpulse 200 4V,199,mid,2020,Digital,129,40.5,12.5,111719
+Hero,Xpulse 200,199,mid,2021,Digital,123,43.4,11.5,121094
+Bajaj,Pulsar 125,124,budget,2022,Semi-Digital,107,57.1,13.1,78906
+Royal Enfield,Classic 350,349,premium,2022,Semi-Digital,150,31.1,14.2,146094
+Hero,Xpulse 200 4V,199,mid,2023,Digital,123,43.5,10.9,121094
+Honda,Unicorn,160,mid,2023,Semi-Digital,128,37.7,10.6,96094
+Hero,Splendor Plus,97,budget,2025,Analog,97,67.1,9.9,61719
+Yamaha,R15 V4,155,mid,2023,Digital,120,42.4,10.5,139844
+Suzuki,Gixxer SF,155,mid,2022,Semi-Digital,140,37.5,10.3,121094
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,117,48.9,11.6,105469
+Honda,Unicorn,160,mid,2020,Semi-Digital,126,41.4,12.9,91406
+TVS,Sport,99,budget,2020,Analog,99,70,8.7,53125
+Hero,Xtreme 125R,125,budget,2020,Digital,109,54.5,10.1,80469
+Honda,CB350RS,348,premium,2021,Digital,162,28.5,17.4,171875
+TVS,Ronin,225,mid,2024,Digital,143,28.7,14.5,135156
+Bajaj,Pulsar N160,160,mid,2021,Digital,123,41,11.3,100000
+Bajaj,Pulsar N250,249,mid,2022,Digital,164,30.3,16.9,134375
+KTM,Adventure 390,373,premium,2023,Digital,209,22.6,13.6,263359
+Hero,Splendor Plus,97,budget,2025,Analog,100,68.6,8.5,54688
+Yamaha,Saluto RX,113,budget,2025,Analog,120,56.3,13.3,57812
+TVS,Apache RR 310,312,premium,2024,Digital,143,35.7,16.6,213281
+Yamaha,FZ-X,149,mid,2023,Digital,109,49.9,12,110156
+Bajaj,CT100,102,budget,2023,Analog,93,65.1,8.1,48438
+Hero,Xtreme 160R,163,mid,2024,Digital,122,42.2,12.3,112500
+KTM,Duke 390,373,premium,2021,Digital,166,21.1,15.6,225191
+Bajaj,Pulsar RS200,199,mid,2022,Digital,139,38.4,10.5,127344
+Bajaj,Pulsar 150,149,mid,2023,Semi-Digital,106,48.8,11.8,91406
+Bajaj,Platina 100,102,budget,2021,Analog,90,74.9,8.2,55469
+Suzuki,Access 125,124,budget,2023,Semi-Digital,118,52.1,12.3,70312
+Honda,CB500X,471,premium,2024,Digital,190,19.6,15.8,471756
+Honda,SP 125,124,budget,2022,Digital,118,57.5,11,75781
+Honda,Shine,124,budget,2021,Semi-Digital,105,59.7,13.5,64844
+KTM,Duke 200,199,mid,2025,Digital,140,43.3,11.3,148438
+Hero,Super Splendor,125,budget,2022,Semi-Digital,111,55.6,12.9,67969
+Hero,Xpulse 200,199,mid,2022,Digital,131,38.1,11.5,113281
+Suzuki,V-Strom SX,249,premium,2023,Digital,147,35.7,18.2,177344
+Bajaj,Pulsar NS200,199,mid,2022,Digital,133,42,11.4,121875
+Yamaha,R15 V4,155,mid,2022,Digital,137,43.8,13.2,140625
+Hero,Xpulse 200 4V,199,mid,2022,Digital,129,46,10.4,114844
+Honda,CB350RS,348,premium,2021,Digital,153,28.3,16.3,171875
+KTM,Duke 390,373,premium,2023,Digital,174,19.5,17.1,234351
+Royal Enfield,Classic 350,349,premium,2022,Semi-Digital,149,31.6,14.2,152344
+TVS,Jupiter 110,109,budget,2024,Semi-Digital,94,64.1,9.8,60156
+Suzuki,Gixxer SF,155,mid,2020,Semi-Digital,124,46.1,14,109375
+Honda,CB300R,293,premium,2023,Digital,150,28.4,16.8,208594
+Bajaj,CT100,102,budget,2025,Analog,99,74.5,9.1,46875
+Yamaha,R3,321,premium,2024,Digital,164,35.6,18.1,342188
+KTM,Adventure 390,373,premium,2023,Digital,195,20.1,17.3,267939
+Bajaj,Pulsar RS200,199,mid,2022,Digital,136,38.9,10.8,135156
+Honda,CD 110 Dream,109,budget,2024,Analog,97,78,9.2,60938
+Hero,Xpulse 200,199,mid,2022,Digital,131,40.7,11.2,120312
+Yamaha,Saluto RX,113,budget,2025,Analog,118,58.2,13.9,61719
+KTM,RC 200,199,mid,2024,Digital,126,37.8,13.9,174219
+Hero,Xpulse 200 4V,199,mid,2023,Digital,128,41.1,12.8,129688
+Honda,CB350 H'ness,348,premium,2024,Digital,149,28.5,18.2,156250
+Bajaj,Pulsar RS200,199,mid,2022,Digital,135,45.4,11.7,126562
+Yamaha,R15 V4,155,mid,2024,Digital,122,41.9,11.9,150000
+KTM,RC 390,373,premium,2020,Digital,183,23.7,18.9,270992
+Bajaj,CT100,102,budget,2023,Analog,90,63.9,9.3,47656
+Royal Enfield,Himalayan 450,452,premium,2020,Digital,209,22.1,17.2,201527
+Bajaj,Platina 100,102,budget,2022,Analog,93,75,8.2,53125
+Royal Enfield,Himalayan 450,452,premium,2021,Digital,186,23.5,13.7,229008
+Honda,CB500X,471,premium,2025,Digital,193,22.6,18.3,442748
+Honda,Hornet 2.0,184,mid,2022,Digital,135,46.3,10.6,107812
+KTM,Adventure 390,373,premium,2020,Digital,179,20.3,14.6,291603
+Honda,CB350RS,348,premium,2023,Digital,164,31.4,18.3,177344
+Hero,Xtreme 125R,125,budget,2022,Digital,108,49.2,12.7,78125
+Honda,SP 125,124,budget,2025,Digital,116,50.8,13.8,79688
+Royal Enfield,Thunderbird 350X,346,premium,2024,Semi-Digital,158,30,18.3,141406
+Suzuki,Gixxer,155,mid,2025,Semi-Digital,123,37,11.9,100781
+Bajaj,Pulsar 125,124,budget,2023,Semi-Digital,118,61.4,10.5,73438
+Royal Enfield,Meteor 350,349,premium,2023,Semi-Digital,157,33.6,13.8,153906
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,133,39.2,10.8,104688
+Hero,Xpulse 200 4V,199,mid,2023,Digital,135,38.8,12.1,128906
+Honda,CD 110 Dream,109,budget,2021,Analog,90,74.1,8.7,57031
+KTM,Duke 200,199,mid,2025,Digital,138,44.7,13.8,146875
+Royal Enfield,Himalayan 450,452,premium,2022,Digital,169,22.1,16.4,216794
+Bajaj,Dominar 400,373,premium,2021,Digital,191,23.7,15.7,187023
+Royal Enfield,Classic 350,349,premium,2021,Semi-Digital,156,33.2,15.1,143750
+Yamaha,R15M,155,mid,2020,Digital,121,42.5,11.5,156250
+Royal Enfield,Meteor 350,349,premium,2021,Semi-Digital,164,32.4,16.4,173438
+Honda,CB350 H'ness,348,premium,2024,Digital,161,33.3,16.3,159375
+Suzuki,V-Strom SX,249,premium,2022,Digital,152,32.7,15.2,181250
+Hero,Glamour,125,budget,2022,Semi-Digital,115,48.8,14,75000
+KTM,Duke 250,248,premium,2020,Digital,142,30.6,15.4,178906
+Hero,Passion Pro,110,budget,2023,Semi-Digital,98,71.1,9.2,62500
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,161,28.9,18.7,160938
+Royal Enfield,Hunter 350,349,premium,2024,Semi-Digital,165,32,14.5,121875
+TVS,Jupiter 110,109,budget,2022,Semi-Digital,87,72.1,8.5,57812
+Suzuki,Gixxer,155,mid,2024,Semi-Digital,136,45.3,11.3,104688
+KTM,Duke 390,373,premium,2021,Digital,161,20.3,17,232824
+Bajaj,Pulsar N250,249,mid,2023,Digital,157,35.4,19.5,132031
+Hero,Xpulse 200,199,mid,2020,Digital,129,44.5,12.5,114062
+KTM,Duke 250,248,premium,2021,Digital,152,32.8,13.2,176562
+TVS,Ronin,225,mid,2020,Digital,146,35.1,14.8,128125
+TVS,Apache RTR 160,159,mid,2020,Semi-Digital,120,41.9,11.3,96094
+TVS,Apache RR 310,312,premium,2025,Digital,142,33.3,18.9,231250
+TVS,Sport,99,budget,2021,Analog,93,72.8,9.2,50000
+Royal Enfield,Meteor 350,349,premium,2021,Semi-Digital,146,35.3,19.8,159375
+KTM,Adventure 390,373,premium,2023,Digital,167,21.3,17.8,270992
+TVS,Apache RTR 160,159,mid,2024,Semi-Digital,129,40.7,10.1,99219
+Hero,Xtreme 160R,163,mid,2025,Digital,140,40.8,10.5,108594
+TVS,Sport,99,budget,2021,Analog,93,77.2,8.6,56250
+Bajaj,CT100,102,budget,2023,Analog,86,68.4,8.9,50000
+KTM,Duke 250,248,premium,2022,Digital,162,34.5,15.9,196094
+Suzuki,Gixxer SF 250,249,mid,2025,Digital,145,33.1,14,157812
+KTM,Duke 200,199,mid,2024,Digital,136,38.6,12.7,148438
+Royal Enfield,Meteor 350,349,premium,2023,Semi-Digital,150,33.4,15.6,162500
+KTM,Duke 125,124,mid,2025,Digital,105,48.7,10.9,145312
+Honda,Shine,124,budget,2020,Semi-Digital,118,49.1,13.8,75781
+Bajaj,Platina 100,102,budget,2021,Analog,99,74.6,9.4,57031
+Bajaj,Pulsar 150,149,mid,2022,Semi-Digital,118,53.4,12.9,96094
+Bajaj,Pulsar 150,149,mid,2021,Semi-Digital,112,61.3,11.5,88281
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,111,53.6,12.4,94531
+Hero,Mavrick 440,440,premium,2024,Digital,182,21.8,18,160305
+Hero,Xtreme 125R,125,budget,2021,Digital,109,57.3,11,75781
+Yamaha,R3,321,premium,2020,Digital,156,30.6,15.2,350781
+Honda,CB300R,293,premium,2022,Digital,149,35.3,16.6,210938
+KTM,RC 390,373,premium,2020,Digital,202,22.3,14.3,271756
+Hero,Xtreme 160R,163,mid,2022,Digital,123,41.7,14,100781
+Suzuki,V-Strom SX,249,premium,2021,Digital,142,29.1,18.8,171094
+Yamaha,MT-03,321,premium,2021,Digital,140,32.6,15.9,378125
+Hero,Mavrick 440,440,premium,2022,Digital,203,19.5,17.1,164885
+Honda,Unicorn,160,mid,2024,Semi-Digital,134,43.6,12.6,94531
+Royal Enfield,Bullet 350,346,premium,2020,Analog,163,35.4,18.6,146875
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,132,40.8,10.4,102344
+Bajaj,Pulsar NS200,199,mid,2025,Digital,129,38.5,13.2,110938
+TVS,Ronin,225,mid,2023,Digital,156,34.6,16.3,137500
+KTM,RC 200,199,mid,2022,Digital,133,41.3,13.9,157031
+Bajaj,Pulsar RS200,199,mid,2023,Digital,136,43.3,10.3,139844
+Yamaha,MT-15 V2,155,mid,2020,Digital,136,45.4,12.2,128906
+Hero,Xtreme 125R,125,budget,2020,Digital,113,57.1,13.1,82031
+Hero,Passion Pro,110,budget,2025,Semi-Digital,86,75.8,8.6,58594
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,110,61.2,13.9,105469
+TVS,Jupiter 110,109,budget,2023,Semi-Digital,85,68.2,9.4,66406
+Yamaha,R15 V4,155,mid,2021,Digital,132,43.8,10.1,135938
+Honda,Hornet 2.0,184,mid,2023,Digital,140,39.1,13.4,114844
+Suzuki,Gixxer SF,155,mid,2025,Semi-Digital,123,41.2,12.8,107812
+Yamaha,R15 V4,155,mid,2020,Digital,132,39.9,12.5,139844
+KTM,RC 390,373,premium,2023,Digital,178,23.2,16.6,275573
+Yamaha,R15 V4,155,mid,2023,Digital,122,40.1,13.6,134375
+Honda,Hornet 2.0,184,mid,2023,Digital,125,41.4,11.4,109375
+Bajaj,Dominar 400,373,premium,2022,Digital,205,23.9,18.1,183206
+Royal Enfield,Interceptor 650,648,premium,2025,Analog,170,23.6,18.2,266412
+Yamaha,MT-15 V2,155,mid,2024,Digital,135,45,10.2,125000
+Hero,Passion Pro,110,budget,2020,Semi-Digital,86,75.5,9.2,60938
+Honda,CB200X,184,mid,2025,Digital,137,44.7,13.5,117969
+Honda,Unicorn,160,mid,2024,Semi-Digital,123,46.7,13.1,92969
+Honda,Unicorn,160,mid,2022,Semi-Digital,126,38.2,12.8,94531
+Yamaha,R3,321,premium,2023,Digital,144,30.7,19.8,351562
+Hero,Splendor Plus,97,budget,2023,Analog,93,64.5,8.7,55469
+TVS,Star City Plus,109,budget,2023,Semi-Digital,98,63.9,9.9,60156
+Suzuki,Access 125,124,budget,2023,Semi-Digital,107,58.6,13.9,73438
+Bajaj,Platina 100,102,budget,2025,Analog,86,64.1,9.8,52344
+TVS,Apache RTR 200 4V,197,mid,2022,Digital,130,44.2,13.6,115625
+Honda,CB350RS,348,premium,2022,Digital,159,33,19.2,177344
+KTM,Duke 200,199,mid,2022,Digital,124,40.3,10.9,163281
+Yamaha,MT-03,321,premium,2021,Digital,165,28.3,18.8,362500
+TVS,Apache RR 310,312,premium,2020,Digital,148,34.6,13.3,226562
+Honda,CB200X,184,mid,2025,Digital,138,46.9,12.7,116406
+Bajaj,Dominar 400,373,premium,2021,Digital,168,22.4,13.7,178626
+Suzuki,Access 125,124,budget,2020,Semi-Digital,118,50.3,11.7,71094
+Honda,CB300R,293,premium,2022,Digital,157,31.3,17.1,210156
+KTM,RC 200,199,mid,2023,Digital,125,46.8,12.8,181250
+Honda,CB300R,293,premium,2024,Digital,155,29.8,15.6,226562
+Honda,CB200X,184,mid,2022,Digital,136,39.9,14,118750
+TVS,Apache RR 310,312,premium,2025,Digital,149,31.4,16.4,211719
+Honda,CB200X,184,mid,2023,Digital,138,42.7,11.9,117969
+Honda,CB300R,293,premium,2024,Digital,144,33.3,17.7,219531
+KTM,Duke 250,248,premium,2021,Digital,154,35.5,18,180469
+TVS,Ronin,225,mid,2024,Digital,157,35.5,16.7,130469
+Yamaha,FZS 25,249,mid,2021,Digital,140,29.5,18.8,128906
+KTM,Adventure 390,373,premium,2023,Digital,161,19.6,13.2,256489
+Suzuki,Gixxer,155,mid,2020,Semi-Digital,129,42.4,10.6,102344
+KTM,Duke 250,248,premium,2022,Digital,141,28.4,14,189062
+Royal Enfield,Classic 350,349,premium,2023,Semi-Digital,164,29.7,16.6,146094
+Yamaha,R3,321,premium,2025,Digital,142,32.4,14.6,345312
+Hero,Passion Pro,110,budget,2023,Semi-Digital,89,74.4,8.2,60156
+Yamaha,R3,321,premium,2024,Digital,157,34.2,16.2,335156
+Hero,Splendor Plus,97,budget,2023,Analog,85,77.9,8.5,60938
+TVS,Radeon,109,budget,2024,Analog,94,65.2,9.1,64062
+TVS,Apache RR 310,312,premium,2024,Digital,148,32.4,19.7,204688
+Royal Enfield,Meteor 350,349,premium,2022,Semi-Digital,147,31.6,14.5,174219
+Royal Enfield,Bullet 350,346,premium,2023,Analog,140,32.8,16.9,125781
+Yamaha,R15 V4,155,mid,2025,Digital,137,43.5,11.8,146875
+Honda,CB200X,184,mid,2021,Digital,120,40.9,11.8,114062
+Bajaj,Pulsar RS200,199,mid,2025,Digital,122,40.6,10.9,142188
+Yamaha,R15M,155,mid,2025,Digital,126,44.1,11.6,167969
+TVS,Apache RTR 160,159,mid,2024,Semi-Digital,139,44.4,10.5,94531
+Hero,Xpulse 200 4V,199,mid,2020,Digital,128,44.3,14,114062
+Suzuki,Gixxer SF,155,mid,2020,Semi-Digital,140,46.4,13.4,115625
+Royal Enfield,Classic 350,349,premium,2020,Semi-Digital,155,32.1,19.2,150781
+Bajaj,Pulsar RS200,199,mid,2024,Digital,126,37,13.2,126562
+Bajaj,Pulsar RS200,199,mid,2025,Digital,130,38.9,10.4,146875
+Yamaha,MT-15 V2,155,mid,2022,Digital,127,45.4,13.3,131250
+Royal Enfield,Bullet 350,346,premium,2024,Analog,164,32.9,13.9,137500
+Hero,Xpulse 200,199,mid,2023,Digital,124,37.6,10.2,121094
+KTM,RC 390,373,premium,2023,Digital,185,23.8,14.6,238168
+Hero,HF Deluxe,97,budget,2020,Analog,95,72,8.9,53906
+Royal Enfield,Bullet 350,346,premium,2021,Analog,165,28.7,17.5,138281
+TVS,Radeon,109,budget,2024,Analog,86,65.7,8.9,59375
+Royal Enfield,Himalayan 450,452,premium,2020,Digital,198,21.8,16.6,210687
+Honda,CB350RS,348,premium,2021,Digital,146,31.4,18.5,159375
+Royal Enfield,Hunter 350,349,premium,2022,Semi-Digital,150,32.8,17.3,122656
+KTM,Duke 390,373,premium,2021,Digital,160,22,16.3,229771
+Bajaj,Pulsar N250,249,mid,2020,Digital,152,34.4,15.5,123438
+Hero,Mavrick 440,440,premium,2020,Digital,197,20.4,14.4,167939
+TVS,Apache RTR 160 4V,159,mid,2021,Digital,127,45.5,13.4,100000
+Honda,SP 125,124,budget,2022,Digital,111,52.9,13.2,70312
+Bajaj,Platina 100,102,budget,2021,Analog,87,76.4,9.6,57031
+Bajaj,Pulsar 150,149,mid,2024,Semi-Digital,112,61.3,10.8,90625
+Suzuki,Gixxer SF,155,mid,2023,Semi-Digital,124,45,10.8,109375
+Honda,CD 110 Dream,109,budget,2021,Analog,96,70.1,8.6,64062
+Royal Enfield,Guerrilla 450,452,premium,2024,Digital,185,20.8,17.5,222137
+Bajaj,Pulsar NS200,199,mid,2022,Digital,133,39.2,11,111719
+Honda,CD 110 Dream,109,budget,2022,Analog,86,65.5,8.9,57031
+Yamaha,FZ-X,149,mid,2025,Digital,110,53.4,10.3,104688
+Honda,CD 110 Dream,109,budget,2022,Analog,92,74.8,8.1,58594
+Bajaj,Pulsar N160,160,mid,2025,Digital,126,45.5,13,99219
+TVS,Jupiter 110,109,budget,2021,Semi-Digital,85,77.5,9.7,57812
+Bajaj,Dominar 400,373,premium,2023,Digital,195,22.5,15.4,175573
+Honda,CD 110 Dream,109,budget,2020,Analog,99,68.6,8.7,59375
+Honda,CB300R,293,premium,2025,Digital,150,34.6,18.3,204688
+Suzuki,Gixxer SF,155,mid,2024,Semi-Digital,124,46.3,13.7,109375
+KTM,Duke 125,124,mid,2023,Digital,120,53.5,12.6,146875
+TVS,Apache RR 310,312,premium,2021,Digital,159,34.5,13.5,204688
+Royal Enfield,Interceptor 650,648,premium,2022,Analog,183,21.8,19,239695
+KTM,Duke 250,248,premium,2021,Digital,142,31.8,13.9,180469
+Bajaj,Pulsar NS200,199,mid,2025,Digital,129,43,12.7,113281
+TVS,Apache RTR 160,159,mid,2024,Semi-Digital,127,43.1,13.5,89062
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,119,60,13.2,100781
+KTM,Duke 125,124,mid,2025,Digital,118,50.8,10.7,139062
+Honda,SP 125,124,budget,2025,Digital,114,52,12.9,75000
+Bajaj,Pulsar N250,249,mid,2022,Digital,142,35.8,15.9,137500
+Bajaj,Platina 100,102,budget,2023,Analog,99,72.3,9.7,50781
+KTM,Duke 125,124,mid,2020,Digital,119,52.7,12.2,126562
+TVS,Star City Plus,109,budget,2021,Semi-Digital,90,75.7,8.6,66406
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,124,43.8,12.9,117969
+Suzuki,Gixxer SF,155,mid,2023,Semi-Digital,123,43.4,10.2,107812
+Hero,Splendor Plus,97,budget,2023,Analog,92,67.9,8.1,53906
+Hero,HF Deluxe,97,budget,2021,Analog,88,77.7,8.1,53125
+Yamaha,MT-03,321,premium,2020,Digital,157,33,14.6,336719
+Honda,Unicorn,160,mid,2025,Semi-Digital,126,37.1,13.3,87500
+Royal Enfield,Guerrilla 450,452,premium,2024,Digital,166,22,14.2,205344
+Honda,SP 125,124,budget,2025,Digital,109,60.6,11.3,78125
+Yamaha,MT-15 V2,155,mid,2025,Digital,140,40.8,14,123438
+Bajaj,Dominar 400,373,premium,2020,Digital,208,23.3,14,169466
+Yamaha,R15M,155,mid,2022,Digital,139,39.4,10.5,150781
+Royal Enfield,Meteor 350,349,premium,2025,Semi-Digital,149,33.1,15.3,167969
+TVS,Star City Plus,109,budget,2024,Semi-Digital,92,75.1,8.6,60938
+KTM,Adventure 390,373,premium,2021,Digital,169,19.6,17.1,280153
+Bajaj,Pulsar NS200,199,mid,2024,Digital,126,38.6,11,112500
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,131,37.8,11.8,107031
+Yamaha,R3,321,premium,2022,Digital,152,28.3,17.2,357812
+Honda,CB500X,471,premium,2020,Digital,184,21.8,15.3,446565
+Yamaha,FZS 25,249,mid,2023,Digital,151,33.8,19.6,122656
+Royal Enfield,Guerrilla 450,452,premium,2024,Digital,162,21.5,14.1,217557
+KTM,RC 390,373,premium,2025,Digital,191,22.1,13.4,274809
+Royal Enfield,Interceptor 650,648,premium,2020,Analog,183,24.2,17.9,264885
+Honda,CB350RS,348,premium,2020,Digital,158,30.1,13.8,165625
+Honda,Shine,124,budget,2023,Semi-Digital,107,61.3,10.7,71875
+KTM,RC 200,199,mid,2025,Digital,138,45.9,13.5,160938
+Honda,Unicorn,160,mid,2020,Semi-Digital,126,39.7,13.9,92188
+Yamaha,R15 V4,155,mid,2022,Digital,129,41.2,10.7,129688
+Honda,CB350 H'ness,348,premium,2025,Digital,146,32.5,14.3,156250
+Bajaj,Pulsar 150,149,mid,2022,Semi-Digital,108,60.5,10.3,86719
+Honda,CB200X,184,mid,2020,Digital,123,41.9,12.7,113281
+Hero,Xtreme 125R,125,budget,2022,Digital,113,55.3,12.4,76562
+Royal Enfield,Hunter 350,349,premium,2020,Semi-Digital,161,35.4,19.8,126562
+Royal Enfield,Bullet 350,346,premium,2024,Analog,144,33.7,15,143750
+TVS,Star City Plus,109,budget,2022,Semi-Digital,91,70.3,8,62500
+Royal Enfield,Scram 411,411,premium,2024,Semi-Digital,198,21.7,18.6,174046
+Royal Enfield,Thunderbird 350X,346,premium,2021,Semi-Digital,143,34.7,18,142969
+Suzuki,Access 125,124,budget,2024,Semi-Digital,107,50.1,13.9,74219
+Yamaha,FZ-X,149,mid,2025,Digital,112,55.5,12.8,100000
+Honda,Unicorn,160,mid,2025,Semi-Digital,128,46.1,11.9,89062
+Honda,CB200X,184,mid,2024,Digital,130,37.9,10.3,120312
+Royal Enfield,Hunter 350,349,premium,2023,Semi-Digital,165,33.2,18.7,126562
+Bajaj,Pulsar RS200,199,mid,2021,Digital,126,44.4,13.4,131250
+Royal Enfield,Continental GT 650,648,premium,2022,Analog,184,20.4,18.6,262595
+Honda,CB300R,293,premium,2022,Digital,154,28.2,18.9,211719
+Yamaha,R15M,155,mid,2024,Digital,121,45.5,14,160938
+Honda,CB200X,184,mid,2023,Digital,135,45.3,10.2,113281
+Royal Enfield,Bullet 350,346,premium,2025,Analog,141,33.5,15.7,128906
+Bajaj,CT100,102,budget,2024,Analog,96,69.6,9.5,50781
+TVS,Apache RTR 160 4V,159,mid,2020,Digital,130,37.9,13.4,108594
+TVS,Apache RR 310,312,premium,2025,Digital,144,31.9,14.4,217188
+Hero,HF Deluxe,97,budget,2020,Analog,98,67.9,8.2,53125
+Yamaha,FZS 25,249,mid,2023,Digital,153,30.8,14.7,122656
+Honda,CB200X,184,mid,2023,Digital,132,43.5,13.5,112500
+Royal Enfield,Continental GT 650,648,premium,2024,Analog,167,20,14.6,250382
+Yamaha,MT-15 V2,155,mid,2021,Digital,140,40.8,10.4,128125
+Hero,Xpulse 200 4V,199,mid,2024,Digital,120,45.2,13.1,125000
+Suzuki,Gixxer,155,mid,2021,Semi-Digital,140,45.2,13.9,105469
+Honda,CB200X,184,mid,2024,Digital,130,41.5,10.8,110938
+Bajaj,CT100,102,budget,2021,Analog,94,78.1,8.8,43750
+Hero,Splendor Plus,97,budget,2025,Analog,99,72.7,8.6,55469
+Royal Enfield,Himalayan 450,452,premium,2022,Digital,175,23.7,19,221374
+Bajaj,Pulsar N250,249,mid,2024,Digital,163,30.3,14.8,138281
+Royal Enfield,Continental GT 650,648,premium,2020,Analog,204,22.9,17.4,265649
+TVS,Raider 125,124,budget,2022,Digital,110,55.8,14,80469
+KTM,RC 390,373,premium,2020,Digital,167,20,15.3,251145
+Honda,Shine,124,budget,2021,Semi-Digital,108,52,11.5,68750
+Honda,Unicorn,160,mid,2025,Semi-Digital,135,42.9,12.3,93750
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,132,40.2,12.7,106250
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,120,38.2,12.6,114062
+Honda,CB350RS,348,premium,2023,Digital,151,33.1,17.9,168750
+Bajaj,Pulsar 125,124,budget,2021,Semi-Digital,118,52,11.2,73438
+Honda,Shine,124,budget,2021,Semi-Digital,107,56.8,12.3,75000
+Honda,CD 110 Dream,109,budget,2025,Analog,98,77.8,8.3,63281
+Yamaha,R15M,155,mid,2025,Digital,120,38.2,10,156250
+KTM,RC 200,199,mid,2024,Digital,136,46.5,11.8,173438
+Bajaj,Platina 100,102,budget,2020,Analog,96,64.5,8.8,54688
+Royal Enfield,Continental GT 650,648,premium,2023,Analog,194,20.7,15.1,245802
+Bajaj,Pulsar N250,249,mid,2020,Digital,160,35.3,19.5,118750
+Yamaha,R15 V4,155,mid,2021,Digital,120,40.5,11.6,130469
+Hero,HF Deluxe,97,budget,2020,Analog,98,76.7,8.3,51562
+TVS,Radeon,109,budget,2025,Analog,93,76.6,9.7,58594
+Bajaj,CT100,102,budget,2023,Analog,91,64.9,8.8,44531
+Royal Enfield,Bullet 350,346,premium,2024,Analog,148,35.5,16.5,145312
+Honda,CB300R,293,premium,2020,Digital,163,33.7,18.5,204688
+Honda,CB300R,293,premium,2025,Digital,150,28.6,13.1,199219
+Yamaha,MT-15 V2,155,mid,2020,Digital,136,43.2,13.5,128125
+TVS,Star City Plus,109,budget,2024,Semi-Digital,90,73.4,9.3,65625
+Honda,CB500X,471,premium,2020,Digital,187,24.3,19.1,423664
+Royal Enfield,Continental GT 650,648,premium,2023,Analog,187,20.5,17.5,255725
+TVS,Apache RR 310,312,premium,2020,Digital,150,31.4,13.4,205469
+Royal Enfield,Classic 350,349,premium,2022,Semi-Digital,148,31.5,13.8,145312
+Hero,HF Deluxe,97,budget,2022,Analog,96,74.1,8.5,56250
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,139,43.3,13.3,89062
+Bajaj,Pulsar 150,149,mid,2021,Semi-Digital,114,56.6,12.1,92969
+Honda,CB500X,471,premium,2022,Digital,208,24.1,16.1,410687
+Honda,CB200X,184,mid,2021,Digital,125,44.9,11.2,125000
+Hero,Xpulse 200,199,mid,2021,Digital,137,41.9,11.8,118750
+Yamaha,MT-03,321,premium,2024,Digital,140,29.7,17.9,352344
+Yamaha,MT-03,321,premium,2021,Digital,149,34.7,14.6,357031
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,128,46.3,14,108594
+Bajaj,Pulsar NS200,199,mid,2024,Digital,130,46.8,11.1,117969
+Honda,CB350 H'ness,348,premium,2022,Digital,140,33,14.2,161719
+Hero,Passion Pro,110,budget,2025,Semi-Digital,97,63.4,9.3,62500
+Suzuki,Gixxer SF 250,249,mid,2021,Digital,165,32.6,18.1,145312
+KTM,RC 390,373,premium,2025,Digital,171,21.8,14.3,250382
+TVS,Apache RTR 160 4V,159,mid,2023,Digital,126,43.9,11,97656
+KTM,Duke 200,199,mid,2020,Digital,132,43,13.1,146094
+Hero,Xtreme 125R,125,budget,2022,Digital,105,56.3,13.4,77344
+Honda,CD 110 Dream,109,budget,2021,Analog,94,75.3,8.1,57812
+TVS,Raider 125,124,budget,2023,Digital,108,55.6,10.6,75781
+Bajaj,Pulsar RS200,199,mid,2020,Digital,132,39.9,12,126562
+Honda,Hornet 2.0,184,mid,2020,Digital,123,43.2,13.6,104688
+Honda,CB500X,471,premium,2022,Digital,202,21.6,15.4,419847
+Honda,Unicorn,160,mid,2021,Semi-Digital,122,45.1,13.1,86719
+Honda,CB350RS,348,premium,2025,Digital,143,34.4,14.9,167188
+Honda,Shine,124,budget,2023,Semi-Digital,118,52.6,12.4,67969
+Royal Enfield,Bullet 350,346,premium,2024,Analog,155,31.4,16.8,128906
+Bajaj,Dominar 400,373,premium,2021,Digital,207,23.5,15.5,180153
+Bajaj,Pulsar NS200,199,mid,2021,Digital,121,46.2,11.2,126562
+Honda,CB350RS,348,premium,2020,Digital,147,30,19.7,181250
+Honda,CB350RS,348,premium,2023,Digital,143,28.6,18.9,168750
+Bajaj,CT100,102,budget,2023,Analog,98,61.8,9.5,42969
+Suzuki,Gixxer,155,mid,2021,Semi-Digital,140,41.4,10.2,108594
+Hero,Super Splendor,125,budget,2022,Semi-Digital,119,59.4,13.7,71875
+Yamaha,R3,321,premium,2021,Digital,156,35.6,18.2,340625
+KTM,Duke 200,199,mid,2025,Digital,122,43.1,12.6,159375
+Royal Enfield,Continental GT 650,648,premium,2022,Analog,166,20.8,13.2,245802
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,129,44.6,13.7,100000
+TVS,Sport,99,budget,2020,Analog,100,78.2,9.9,50781
+Hero,HF Deluxe,97,budget,2025,Analog,97,64.9,9.3,58594
+Royal Enfield,Bullet 350,346,premium,2020,Analog,165,28.3,15,134375
+Honda,CB500X,471,premium,2025,Digital,173,20.6,14.1,455725
+Yamaha,R3,321,premium,2024,Digital,144,31.6,19,352344
+KTM,RC 390,373,premium,2021,Digital,199,20.5,17,236641
+Yamaha,R15M,155,mid,2022,Digital,122,42.5,10.7,146094
+TVS,Apache RTR 200 4V,197,mid,2022,Digital,134,37.7,13.1,110938
+KTM,Adventure 390,373,premium,2024,Digital,183,21.9,19.4,281679
+Honda,CB300R,293,premium,2022,Digital,161,31,19.1,208594
+Hero,Xtreme 125R,125,budget,2022,Digital,105,57.6,11.5,83594
+KTM,Duke 200,199,mid,2023,Digital,134,37.9,10.4,164844
+Bajaj,Pulsar 125,124,budget,2024,Semi-Digital,115,51,11.9,77344
+Yamaha,FZS 25,249,mid,2024,Digital,146,29.3,18.4,121094
+Hero,Xpulse 200,199,mid,2025,Digital,126,39.1,11.7,121094
+TVS,Radeon,109,budget,2025,Analog,99,63,9.8,62500
+Bajaj,Pulsar 125,124,budget,2023,Semi-Digital,114,61.1,11.9,78125
+Suzuki,Gixxer SF,155,mid,2024,Semi-Digital,138,46.2,13.1,116406
+Bajaj,Pulsar N160,160,mid,2023,Digital,130,43.7,13.7,94531
+Yamaha,R15M,155,mid,2021,Digital,120,39.6,12.5,165625
+Honda,SP 125,124,budget,2022,Digital,110,55.6,10.8,71094
+Bajaj,Pulsar 150,149,mid,2020,Semi-Digital,114,48.6,12.8,96875
+Yamaha,FZ-S V3,149,mid,2023,Semi-Digital,115,55.3,11.7,100000
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,118,59.6,13.8,63281
+Honda,SP 125,124,budget,2024,Digital,118,48.6,13.7,82812
+Honda,SP 125,124,budget,2023,Digital,118,52.2,12.2,78125
+Honda,Hornet 2.0,184,mid,2022,Digital,140,41.1,13.1,103906
+Yamaha,R3,321,premium,2020,Digital,140,33.3,14.1,339062
+Royal Enfield,Guerrilla 450,452,premium,2023,Digital,196,21.1,14.3,233588
+KTM,Duke 125,124,mid,2022,Digital,117,60.8,12.1,143750
+KTM,RC 390,373,premium,2025,Digital,210,22.7,19.4,245038
+Suzuki,Gixxer SF 250,249,mid,2024,Digital,160,31.5,18,143750
+Honda,CD 110 Dream,109,budget,2021,Analog,96,72.3,8.6,61719
+Suzuki,Gixxer SF,155,mid,2021,Semi-Digital,121,44.7,12.5,119531
+Honda,Unicorn,160,mid,2022,Semi-Digital,125,39.8,13.7,84375
+Bajaj,Pulsar NS200,199,mid,2023,Digital,140,41.9,11.5,114844
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,145,28.2,19,167188
+Honda,CB200X,184,mid,2022,Digital,120,43,13.7,125781
+Bajaj,Pulsar 150,149,mid,2020,Semi-Digital,116,51.3,11.3,91406
+Bajaj,Pulsar RS200,199,mid,2025,Digital,122,41.8,11.2,127344
+Yamaha,R15M,155,mid,2024,Digital,128,38.7,11.2,154688
+Bajaj,Pulsar NS200,199,mid,2024,Digital,128,43,11.5,125781
+Bajaj,Pulsar N160,160,mid,2023,Digital,121,41.5,11.2,102344
+Suzuki,Gixxer,155,mid,2021,Semi-Digital,125,41.3,12.6,103125
+Royal Enfield,Guerrilla 450,452,premium,2022,Digital,181,19.4,19.3,209160
+Suzuki,V-Strom SX,249,premium,2025,Digital,148,29,13.5,160156
+KTM,Duke 390,373,premium,2022,Digital,191,20.4,15.9,243511
+Honda,CB200X,184,mid,2024,Digital,129,42.8,14,116406
+Yamaha,FZ-X,149,mid,2020,Digital,106,60.5,11.9,101562
+KTM,Duke 390,373,premium,2020,Digital,209,19.8,15.8,245038
+Yamaha,FZ-S V3,149,mid,2020,Semi-Digital,108,60.8,10.6,101562
+Royal Enfield,Classic 350,349,premium,2024,Semi-Digital,165,29.6,19.9,160938
+Hero,Xtreme 160R,163,mid,2023,Digital,130,37.7,11.1,101562
+Bajaj,Platina 100,102,budget,2020,Analog,98,76.1,9,57031
+TVS,Sport,99,budget,2022,Analog,100,74.6,9.4,53906
+Royal Enfield,Himalayan 450,452,premium,2020,Digital,164,23,17.7,219847
+Yamaha,FZ-X,149,mid,2025,Digital,115,59.1,10.6,110938
+Yamaha,R3,321,premium,2023,Digital,159,35.6,14.3,329688
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,124,43.5,10.4,92969
+Hero,Passion Pro,110,budget,2024,Semi-Digital,96,70.5,8.2,66406
+KTM,RC 390,373,premium,2025,Digital,177,19.6,15.7,244275
+KTM,RC 200,199,mid,2025,Digital,135,42.3,10.2,159375
+TVS,Star City Plus,109,budget,2022,Semi-Digital,92,71.3,8.5,68750
+KTM,Duke 200,199,mid,2022,Digital,126,39.7,12.5,153906
+TVS,Apache RTR 160 4V,159,mid,2025,Digital,129,43.2,10.3,109375
+Bajaj,Pulsar 125,124,budget,2022,Semi-Digital,115,54.7,13.5,71875
+Bajaj,Platina 100,102,budget,2020,Analog,100,71.4,9.6,54688
+TVS,Apache RTR 200 4V,197,mid,2022,Digital,123,44.8,11.8,123438
+Royal Enfield,Thunderbird 350X,346,premium,2024,Semi-Digital,151,31.7,18.4,155469
+Yamaha,MT-15 V2,155,mid,2021,Digital,133,38.5,11.4,124219
+Hero,Glamour,125,budget,2023,Semi-Digital,107,51.1,12.6,71094
+TVS,Apache RTR 160,159,mid,2025,Semi-Digital,136,46.9,11.4,99219
+Royal Enfield,Bullet 350,346,premium,2024,Analog,158,29.6,13.9,134375
+Yamaha,FZ-S V3,149,mid,2025,Semi-Digital,120,61.2,10.6,102344
+TVS,Apache RTR 200 4V,197,mid,2021,Digital,129,37.6,11.1,119531
+Honda,CB200X,184,mid,2022,Digital,121,45.4,13.1,108594
+Yamaha,R3,321,premium,2020,Digital,144,33.6,15,360938
+Hero,Super Splendor,125,budget,2022,Semi-Digital,117,53.5,12.4,70312
+Bajaj,Platina 110 H-Gear,115,budget,2024,Semi-Digital,111,50.2,10.8,63281
+TVS,Ronin,225,mid,2024,Digital,165,29.6,16.1,120312
+Royal Enfield,Meteor 350,349,premium,2024,Semi-Digital,153,31.4,13.2,164062
